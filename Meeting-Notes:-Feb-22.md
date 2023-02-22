@@ -9,8 +9,12 @@ Basic:
 Advanced/App Specific Usage: 
 
 - Facial recognition to identify coworkers
-- Adjusting resolution
-- Framerate
+- Adjusting resolution (Which is limited to 32 or 16 pixel blocks, depending on whether it is the vertical or horizontal resolution)
+- Framerate (Shouldn't be too high, as it isn't a big deal)
+
+Tommy Doc:
+
+https://docs.google.com/document/d/1bGQ509HoahcxVB91ZrtV6kAW7_rNiY-q_yXJGCxq6fw/edit
 
 Kent: 
 
