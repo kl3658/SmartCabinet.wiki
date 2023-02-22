@@ -37,3 +37,9 @@ Advanced/App Specific:
 - Explain the usage of the HX711 library 
 - Compare load cell force graph versus band and how it is more accurate
 
+Kent Doc: 
+
+https://docs.google.com/document/d/1rGbxLSlN_vISHI65ptFqB-ON1kLqj29i6MLMEuJpbqY/edit?usp=sharing
+
+
+
