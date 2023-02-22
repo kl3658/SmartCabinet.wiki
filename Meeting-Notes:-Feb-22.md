@@ -20,6 +20,7 @@ Kent:
 Resistive Band: 
 Basic: 
 - The code outputs a pressure pad value from 1023-0
+
 Advanced/App Specific: 
 - Converting this value into a weight value
 - Changed the pull up resistor setup to a pull down resistor setup 
@@ -29,6 +30,7 @@ Advanced/App Specific:
 Load Cell: 
 Basic: 
 - Done
+
 Advanced/App Specific: 
 - Converting the value to weight (load cell graph is linear) 
 - Adding a way to tare to set the weight to zero
