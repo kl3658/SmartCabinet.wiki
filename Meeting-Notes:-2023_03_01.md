@@ -2,7 +2,7 @@ Tommy:
 
 - Camera Function Fill In Done #11
 - Camera Part Detecting Face -> Skipping, later on #12 
-- Image processing / image capture -> format of image output #22
+- Image processing / image capture -> format of image output #22, #23
 
 Kent: 
 
