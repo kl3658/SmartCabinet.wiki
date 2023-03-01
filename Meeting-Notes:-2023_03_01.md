@@ -11,5 +11,8 @@ Kent:
 - Get more hardware to get the load cell detecting weight better #20 
 - Start thinking of a persona #21
 
+Locking: 
+- Servo motor
+- RFID / matrix keypad
 
 
