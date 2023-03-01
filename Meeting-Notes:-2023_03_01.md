@@ -14,5 +14,7 @@ Kent:
 Locking: 
 - Servo motor
 - RFID / matrix keypad
+- Having two modes (locked and unlocked mode)
+- Maybe have the user choose what mode they want it when we have the final product 
 
 
