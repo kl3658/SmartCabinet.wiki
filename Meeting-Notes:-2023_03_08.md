@@ -1,0 +1,19 @@
+- make sure every issue is has milestone
+- check and mkae sure its the right status
+- create issues for each milestone
+- using individual componenets
+- ux design: edit it for
+- collecting user stories (about the user more than the issue)
+- what is the experience of the people using the product
+- people in the office eating the snacks (how often little to a lot) 
+- the office managers that has to order and maintain the cabinet
+- creating affinity maps (create an issue for this)
+- issue for persona design
+- walk thorugh the use of the product from the pov of each of the personas (*the office worker, the manager) 
+- talk about what features there are and what it is supposed to work
+- ux design (sketch interface, how it'll look like and wokr)
+- browser based interface (keypad code or not, locked by default or not, et configurfed there)
+- create a wireframe for each page
+- get manager approval after everything (issue)
+- application logic milestone
+- issue for application to manage state for cabinet (locked and unlocked etc) 
