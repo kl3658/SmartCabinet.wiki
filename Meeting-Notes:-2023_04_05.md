@@ -1,0 +1,2 @@
+- Finished Wireframe for Project
+- Personas + Walkthroughs done
